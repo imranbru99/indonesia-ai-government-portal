@@ -1,0 +1,2683 @@
+{
+  "name": "Indonesia",
+  "slug": "indonesia",
+  "iso2": "ID",
+  "accent": "#FF0000",
+  "capital": "Jakarta",
+  "officialName": "Republik Indonesia",
+  "tagline": "Jakarta and the provinces, through President Prabowo's Kabinet Merah Putih.",
+  "population": "About 283 million",
+  "departmentsOnline": 50,
+  "languages": [
+    "Indonesian"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The Red and White Cabinet, including the 2025 replacement of the SOE ministry.",
+    "Province, kabupaten or kota, and kecamatan.",
+    "NIK, BPJS and the education ministries stay on their own desks."
+  ],
+  "priorityServices": [
+    "polkam",
+    "kumham",
+    "perekonomian",
+    "infrastruktur",
+    "pmk",
+    "pemberdayaan"
+  ],
+  "nationalFocus": "Keep BPJS Kesehatan with the health ministry and Dana BOS with primary and secondary education.",
+  "geo": {
+    "levels": [
+      "Provinsi",
+      "Kabupaten atau kota",
+      "Kecamatan"
+    ],
+    "regions": [
+      {
+        "name": "DKI Jakarta",
+        "districts": [
+          {
+            "name": "Kota Jakarta Pusat",
+            "areas": [
+              "Gambir",
+              "Menteng"
+            ]
+          },
+          {
+            "name": "Kota Jakarta Selatan",
+            "areas": [
+              "Kebayoran Baru",
+              "Setiabudi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jawa Barat",
+        "districts": [
+          {
+            "name": "Kota Bandung",
+            "areas": [
+              "Coblong",
+              "Cicendo"
+            ]
+          },
+          {
+            "name": "Kabupaten Bogor",
+            "areas": [
+              "Cibinong",
+              "Ciawi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jawa Tengah",
+        "districts": [
+          {
+            "name": "Kota Semarang",
+            "areas": [
+              "Semarang Tengah",
+              "Banyumanik"
+            ]
+          },
+          {
+            "name": "Kabupaten Banyumas",
+            "areas": [
+              "Purwokerto",
+              "Sokaraja"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jawa Timur",
+        "districts": [
+          {
+            "name": "Kota Surabaya",
+            "areas": [
+              "Genteng",
+              "Tegalsari"
+            ]
+          },
+          {
+            "name": "Kabupaten Malang",
+            "areas": [
+              "Kepanjen",
+              "Lawang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "DI Yogyakarta",
+        "districts": [
+          {
+            "name": "Kota Yogyakarta",
+            "areas": [
+              "Danurejan",
+              "Gondomanan"
+            ]
+          },
+          {
+            "name": "Kabupaten Sleman",
+            "areas": [
+              "Depok",
+              "Mlati"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bali",
+        "districts": [
+          {
+            "name": "Kota Denpasar",
+            "areas": [
+              "Denpasar Barat",
+              "Denpasar Selatan"
+            ]
+          },
+          {
+            "name": "Kabupaten Gianyar",
+            "areas": [
+              "Ubud",
+              "Sukawati"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sumatera Utara",
+        "districts": [
+          {
+            "name": "Kota Medan",
+            "areas": [
+              "Medan Petisah",
+              "Medan Baru"
+            ]
+          },
+          {
+            "name": "Kabupaten Deli Serdang",
+            "areas": [
+              "Lubuk Pakam",
+              "Percut Sei Tuan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sulawesi Selatan",
+        "districts": [
+          {
+            "name": "Kota Makassar",
+            "areas": [
+              "Ujung Pandang",
+              "Panakkukang"
+            ]
+          },
+          {
+            "name": "Kabupaten Gowa",
+            "areas": [
+              "Somba Opu",
+              "Pallangga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kalimantan Timur",
+        "districts": [
+          {
+            "name": "Kota Samarinda",
+            "areas": [
+              "Samarinda Ulu",
+              "Samarinda Ilir"
+            ]
+          },
+          {
+            "name": "Kota Balikpapan",
+            "areas": [
+              "Balikpapan Selatan",
+              "Balikpapan Utara"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Papua",
+        "districts": [
+          {
+            "name": "Kota Jayapura",
+            "areas": [
+              "Jayapura Utara",
+              "Abepura"
+            ]
+          },
+          {
+            "name": "Kabupaten Jayapura",
+            "areas": [
+              "Sentani",
+              "Depapre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aceh",
+        "districts": [
+          {
+            "name": "Kota Banda Aceh",
+            "areas": [
+              "Baiturrahman",
+              "Kuta Alam"
+            ]
+          },
+          {
+            "name": "Kabupaten Aceh Besar",
+            "areas": [
+              "Jantho",
+              "Darul Imarah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nusa Tenggara Barat",
+        "districts": [
+          {
+            "name": "Kota Mataram",
+            "areas": [
+              "Mataram",
+              "Ampenan"
+            ]
+          },
+          {
+            "name": "Kabupaten Lombok Barat",
+            "areas": [
+              "Gerung",
+              "Labuapi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is both head of state and head of government. The Red and White Cabinet uses coordinating ministers and line ministries.",
+  "executive": "President Prabowo Subianto has led the Red and White Cabinet since 21 October 2024, with Vice President Gibran Rakabuming Raka. The Ministry of State-Owned Enterprises was replaced in October 2025 by the State-Owned Enterprise Management Agency. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Indonesia services for President Prabowo Subianto's Kabinet Merah Putih: BPJS Kesehatan, Dana BOS, Dukcapil and the coordinating ministries, across the 38 provinces.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Red_and_White_Cabinet",
+    "https://www.indonesia.go.id/"
+  ],
+  "ministries": [
+    {
+      "slug": "polkam",
+      "name": "Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs)",
+      "description": "Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs) is the desk residents of Republik Indonesia use for Koordinasi keamanan, Nota politik dalam negeri, and Laporan situasi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Koordinasi keamanan",
+          "description": "Koordinasi keamanan is a live service of Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota politik dalam negeri",
+          "description": "Nota politik dalam negeri is a live service of Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan situasi",
+          "description": "Laporan situasi is a live service of Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi keamanan file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs).",
+        "The receipt for Nota politik dalam negeri is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan situasi without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi keamanan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota politik dalam negeri, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi keamanan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Politik dan Keamanan (Coordinating Ministry for Political and Security Affairs). Ask whether Koordinasi keamanan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi keamanan with the name and date already held for Nota politik dalam negeri."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan situasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kumham",
+      "name": "Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections)",
+      "description": "Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections) is the desk residents of Republik Indonesia use for Koordinasi keimigrasian, Nota HAM, and Laporan pemasyarakatan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Koordinasi keimigrasian",
+          "description": "Koordinasi keimigrasian is a live service of Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota HAM",
+          "description": "Nota HAM is a live service of Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan pemasyarakatan",
+          "description": "Laporan pemasyarakatan is a live service of Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi keimigrasian file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections).",
+        "The receipt for Nota HAM is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan pemasyarakatan without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi keimigrasian, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota HAM, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi keimigrasian",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan (Legal, Human Rights, Immigration and Corrections). Ask whether Koordinasi keimigrasian is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi keimigrasian with the name and date already held for Nota HAM."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan pemasyarakatan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perekonomian",
+      "name": "Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs)",
+      "description": "Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs) is the desk residents of Republik Indonesia use for Paket kebijakan ekonomi, Koordinasi investasi, and Laporan inflasi pangan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Paket kebijakan ekonomi",
+          "description": "Paket kebijakan ekonomi is a live service of Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Koordinasi investasi",
+          "description": "Koordinasi investasi is a live service of Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan inflasi pangan",
+          "description": "Laporan inflasi pangan is a live service of Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Paket kebijakan ekonomi file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs).",
+        "The receipt for Koordinasi investasi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan inflasi pangan without travelling twice."
+      ],
+      "documentTips": [
+        "For Paket kebijakan ekonomi, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Koordinasi investasi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Paket kebijakan ekonomi",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Perekonomian (Coordinating Ministry for Economic Affairs). Ask whether Paket kebijakan ekonomi is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Paket kebijakan ekonomi with the name and date already held for Koordinasi investasi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan inflasi pangan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastruktur",
+      "name": "Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development)",
+      "description": "Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development) is the desk residents of Republik Indonesia use for Koordinasi proyek strategis, Nota kewilayahan, and Sinkronisasi infrastruktur. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Koordinasi proyek strategis",
+          "description": "Koordinasi proyek strategis is a live service of Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota kewilayahan",
+          "description": "Nota kewilayahan is a live service of Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sinkronisasi infrastruktur",
+          "description": "Sinkronisasi infrastruktur is a live service of Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi proyek strategis file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development).",
+        "The receipt for Nota kewilayahan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sinkronisasi infrastruktur without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi proyek strategis, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota kewilayahan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi proyek strategis",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan (Infrastructure and Regional Development). Ask whether Koordinasi proyek strategis is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi proyek strategis with the name and date already held for Nota kewilayahan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sinkronisasi infrastruktur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pmk",
+      "name": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture)",
+      "description": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture) is the desk residents of Republik Indonesia use for Koordinasi pendidikan, Nota kebudayaan, and Laporan pembangunan manusia. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Koordinasi pendidikan",
+          "description": "Koordinasi pendidikan is a live service of Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota kebudayaan",
+          "description": "Nota kebudayaan is a live service of Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan pembangunan manusia",
+          "description": "Laporan pembangunan manusia is a live service of Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi pendidikan file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture).",
+        "The receipt for Nota kebudayaan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan pembangunan manusia without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi pendidikan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota kebudayaan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi pendidikan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Human Development and Culture). Ask whether Koordinasi pendidikan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi pendidikan with the name and date already held for Nota kebudayaan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan pembangunan manusia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pemberdayaan",
+      "name": "Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment)",
+      "description": "Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment) is the desk residents of Republik Indonesia use for Koordinasi bansos, Nota pemberdayaan desa, and Laporan kemiskinan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Koordinasi bansos",
+          "description": "Koordinasi bansos is a live service of Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota pemberdayaan desa",
+          "description": "Nota pemberdayaan desa is a live service of Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan kemiskinan",
+          "description": "Laporan kemiskinan is a live service of Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi bansos file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment).",
+        "The receipt for Nota pemberdayaan desa is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan kemiskinan without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi bansos, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota pemberdayaan desa, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi bansos",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Social Empowerment). Ask whether Koordinasi bansos is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi bansos with the name and date already held for Nota pemberdayaan desa."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan kemiskinan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pangan",
+      "name": "Kementerian Koordinator Bidang Pangan (Food Affairs)",
+      "description": "Kementerian Koordinator Bidang Pangan (Food Affairs) is the desk residents of Republik Indonesia use for Koordinasi cadangan pangan, Nota stabilisasi harga, and Laporan panen. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Koordinasi cadangan pangan",
+          "description": "Koordinasi cadangan pangan is a live service of Kementerian Koordinator Bidang Pangan (Food Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota stabilisasi harga",
+          "description": "Nota stabilisasi harga is a live service of Kementerian Koordinator Bidang Pangan (Food Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan panen",
+          "description": "Laporan panen is a live service of Kementerian Koordinator Bidang Pangan (Food Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi cadangan pangan file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Pangan (Food Affairs).",
+        "The receipt for Nota stabilisasi harga is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan panen without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi cadangan pangan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota stabilisasi harga, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi cadangan pangan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Pangan (Food Affairs). Ask whether Koordinasi cadangan pangan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi cadangan pangan with the name and date already held for Nota stabilisasi harga."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan panen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hilirisasi",
+      "name": "Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy)",
+      "description": "Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy) is the desk residents of Republik Indonesia use for Koordinasi hilirisasi, Nota energi, and Laporan smelter. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Koordinasi hilirisasi",
+          "description": "Koordinasi hilirisasi is a live service of Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Nota energi",
+          "description": "Nota energi is a live service of Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan smelter",
+          "description": "Laporan smelter is a live service of Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Koordinasi hilirisasi file was sent back because the name on the form does not match the civil register used by Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy).",
+        "The receipt for Nota energi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan smelter without travelling twice."
+      ],
+      "documentTips": [
+        "For Koordinasi hilirisasi, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Nota energi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Koordinasi hilirisasi",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koordinator Bidang Hilirisasi dan Energi (Downstream Industry and Energy). Ask whether Koordinasi hilirisasi is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Koordinasi hilirisasi with the name and date already held for Nota energi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan smelter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "setneg",
+      "name": "Kementerian Sekretariat Negara (State Secretariat)",
+      "description": "Kementerian Sekretariat Negara (State Secretariat) is the desk residents of Republik Indonesia use for Keputusan presiden, Agenda kenegaraan, and Permohonan audiensi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Keputusan presiden",
+          "description": "Keputusan presiden is a live service of Kementerian Sekretariat Negara (State Secretariat). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Agenda kenegaraan",
+          "description": "Agenda kenegaraan is a live service of Kementerian Sekretariat Negara (State Secretariat). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Permohonan audiensi",
+          "description": "Permohonan audiensi is a live service of Kementerian Sekretariat Negara (State Secretariat). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Keputusan presiden file was sent back because the name on the form does not match the civil register used by Kementerian Sekretariat Negara (State Secretariat).",
+        "The receipt for Agenda kenegaraan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Permohonan audiensi without travelling twice."
+      ],
+      "documentTips": [
+        "For Keputusan presiden, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Agenda kenegaraan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Keputusan presiden",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Sekretariat Negara (State Secretariat). Ask whether Keputusan presiden is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Keputusan presiden with the name and date already held for Agenda kenegaraan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Permohonan audiensi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dalam-negeri",
+      "name": "Kementerian Dalam Negeri (Home Affairs)",
+      "description": "Kementerian Dalam Negeri (Home Affairs) is the desk residents of Republik Indonesia use for KTP elektronik, Kartu keluarga, and Akta catatan sipil. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "KTP elektronik",
+          "description": "KTP elektronik is a live service of Kementerian Dalam Negeri (Home Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kartu keluarga",
+          "description": "Kartu keluarga is a live service of Kementerian Dalam Negeri (Home Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Akta catatan sipil",
+          "description": "Akta catatan sipil is a live service of Kementerian Dalam Negeri (Home Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A KTP elektronik file was sent back because the name on the form does not match the civil register used by Kementerian Dalam Negeri (Home Affairs).",
+        "The receipt for Kartu keluarga is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Akta catatan sipil without travelling twice."
+      ],
+      "documentTips": [
+        "For KTP elektronik, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kartu keluarga, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File KTP elektronik",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Dalam Negeri (Home Affairs). Ask whether KTP elektronik is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for KTP elektronik with the name and date already held for Kartu keluarga."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Akta catatan sipil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "luar-negeri",
+      "name": "Kementerian Luar Negeri (Foreign Affairs)",
+      "description": "Kementerian Luar Negeri (Foreign Affairs) is the desk residents of Republik Indonesia use for Paspor Republik Indonesia, Legalisasi dokumen, and Lapor diri WNI. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Paspor Republik Indonesia",
+          "description": "Paspor Republik Indonesia is a live service of Kementerian Luar Negeri (Foreign Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legalisasi dokumen",
+          "description": "Legalisasi dokumen is a live service of Kementerian Luar Negeri (Foreign Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lapor diri WNI",
+          "description": "Lapor diri WNI is a live service of Kementerian Luar Negeri (Foreign Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Paspor Republik Indonesia file was sent back because the name on the form does not match the civil register used by Kementerian Luar Negeri (Foreign Affairs).",
+        "The receipt for Legalisasi dokumen is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Lapor diri WNI without travelling twice."
+      ],
+      "documentTips": [
+        "For Paspor Republik Indonesia, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Legalisasi dokumen, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Paspor Republik Indonesia",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Luar Negeri (Foreign Affairs). Ask whether Paspor Republik Indonesia is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Paspor Republik Indonesia with the name and date already held for Legalisasi dokumen."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Lapor diri WNI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pertahanan",
+      "name": "Kementerian Pertahanan (Defence)",
+      "description": "Kementerian Pertahanan (Defence) is the desk residents of Republik Indonesia use for Kartu veteran, Pendaftaran komponen cadangan, and Urusan dinas militer. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Kartu veteran",
+          "description": "Kartu veteran is a live service of Kementerian Pertahanan (Defence). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pendaftaran komponen cadangan",
+          "description": "Pendaftaran komponen cadangan is a live service of Kementerian Pertahanan (Defence). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Urusan dinas militer",
+          "description": "Urusan dinas militer is a live service of Kementerian Pertahanan (Defence). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kartu veteran file was sent back because the name on the form does not match the civil register used by Kementerian Pertahanan (Defence).",
+        "The receipt for Pendaftaran komponen cadangan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Urusan dinas militer without travelling twice."
+      ],
+      "documentTips": [
+        "For Kartu veteran, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pendaftaran komponen cadangan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kartu veteran",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pertahanan (Defence). Ask whether Kartu veteran is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kartu veteran with the name and date already held for Pendaftaran komponen cadangan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Urusan dinas militer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hukum",
+      "name": "Kementerian Hukum (Law)",
+      "description": "Kementerian Hukum (Law) is the desk residents of Republik Indonesia use for Pengesahan badan hukum, Fidusia, and Legalisasi notaris. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Pengesahan badan hukum",
+          "description": "Pengesahan badan hukum is a live service of Kementerian Hukum (Law). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fidusia",
+          "description": "Fidusia is a live service of Kementerian Hukum (Law). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legalisasi notaris",
+          "description": "Legalisasi notaris is a live service of Kementerian Hukum (Law). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pengesahan badan hukum file was sent back because the name on the form does not match the civil register used by Kementerian Hukum (Law).",
+        "The receipt for Fidusia is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Legalisasi notaris without travelling twice."
+      ],
+      "documentTips": [
+        "For Pengesahan badan hukum, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fidusia, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pengesahan badan hukum",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Hukum (Law). Ask whether Pengesahan badan hukum is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pengesahan badan hukum with the name and date already held for Fidusia."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Legalisasi notaris."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ham",
+      "name": "Kementerian Hak Asasi Manusia (Human Rights)",
+      "description": "Kementerian Hak Asasi Manusia (Human Rights) is the desk residents of Republik Indonesia use for Pengaduan HAM, Pendampingan korban, and Laporan pelanggaran. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Pengaduan HAM",
+          "description": "Pengaduan HAM is a live service of Kementerian Hak Asasi Manusia (Human Rights). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pendampingan korban",
+          "description": "Pendampingan korban is a live service of Kementerian Hak Asasi Manusia (Human Rights). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laporan pelanggaran",
+          "description": "Laporan pelanggaran is a live service of Kementerian Hak Asasi Manusia (Human Rights). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pengaduan HAM file was sent back because the name on the form does not match the civil register used by Kementerian Hak Asasi Manusia (Human Rights).",
+        "The receipt for Pendampingan korban is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Laporan pelanggaran without travelling twice."
+      ],
+      "documentTips": [
+        "For Pengaduan HAM, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pendampingan korban, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pengaduan HAM",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Hak Asasi Manusia (Human Rights). Ask whether Pengaduan HAM is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pengaduan HAM with the name and date already held for Pendampingan korban."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Laporan pelanggaran."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "imigrasi",
+      "name": "Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections)",
+      "description": "Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections) is the desk residents of Republik Indonesia use for Izin tinggal, Layanan paspor di imigrasi, and Hak napi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Izin tinggal",
+          "description": "Izin tinggal is a live service of Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Layanan paspor di imigrasi",
+          "description": "Layanan paspor di imigrasi is a live service of Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hak napi",
+          "description": "Hak napi is a live service of Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Izin tinggal file was sent back because the name on the form does not match the civil register used by Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections).",
+        "The receipt for Layanan paspor di imigrasi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Hak napi without travelling twice."
+      ],
+      "documentTips": [
+        "For Izin tinggal, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Layanan paspor di imigrasi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Izin tinggal",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Imigrasi dan Pemasyarakatan (Immigration and Corrections). Ask whether Izin tinggal is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Izin tinggal with the name and date already held for Layanan paspor di imigrasi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Hak napi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "keuangan",
+      "name": "Kementerian Keuangan (Finance)",
+      "description": "Kementerian Keuangan (Finance) is the desk residents of Republik Indonesia use for NPWP, SPT tahunan, and Pembebasan bea masuk. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "NPWP",
+          "description": "NPWP is a live service of Kementerian Keuangan (Finance). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "SPT tahunan",
+          "description": "SPT tahunan is a live service of Kementerian Keuangan (Finance). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pembebasan bea masuk",
+          "description": "Pembebasan bea masuk is a live service of Kementerian Keuangan (Finance). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NPWP file was sent back because the name on the form does not match the civil register used by Kementerian Keuangan (Finance).",
+        "The receipt for SPT tahunan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pembebasan bea masuk without travelling twice."
+      ],
+      "documentTips": [
+        "For NPWP, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For SPT tahunan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NPWP",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Keuangan (Finance). Ask whether NPWP is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NPWP with the name and date already held for SPT tahunan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pembebasan bea masuk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "esdm",
+      "name": "Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources)",
+      "description": "Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources) is the desk residents of Republik Indonesia use for Sambungan listrik PLN, Izin usaha pertambangan, and Keluhan BBM. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Sambungan listrik PLN",
+          "description": "Sambungan listrik PLN is a live service of Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin usaha pertambangan",
+          "description": "Izin usaha pertambangan is a live service of Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Keluhan BBM",
+          "description": "Keluhan BBM is a live service of Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sambungan listrik PLN file was sent back because the name on the form does not match the civil register used by Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources).",
+        "The receipt for Izin usaha pertambangan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Keluhan BBM without travelling twice."
+      ],
+      "documentTips": [
+        "For Sambungan listrik PLN, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Izin usaha pertambangan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sambungan listrik PLN",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Energi dan Sumber Daya Mineral (Energy and Mineral Resources). Ask whether Sambungan listrik PLN is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sambungan listrik PLN with the name and date already held for Izin usaha pertambangan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Keluhan BBM."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perindustrian",
+      "name": "Kementerian Perindustrian (Industry)",
+      "description": "Kementerian Perindustrian (Industry) is the desk residents of Republik Indonesia use for Izin industri, Fasilitas kawasan industri, and Sertifikat TKDN. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Izin industri",
+          "description": "Izin industri is a live service of Kementerian Perindustrian (Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fasilitas kawasan industri",
+          "description": "Fasilitas kawasan industri is a live service of Kementerian Perindustrian (Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat TKDN",
+          "description": "Sertifikat TKDN is a live service of Kementerian Perindustrian (Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Izin industri file was sent back because the name on the form does not match the civil register used by Kementerian Perindustrian (Industry).",
+        "The receipt for Fasilitas kawasan industri is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sertifikat TKDN without travelling twice."
+      ],
+      "documentTips": [
+        "For Izin industri, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fasilitas kawasan industri, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Izin industri",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Perindustrian (Industry). Ask whether Izin industri is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Izin industri with the name and date already held for Fasilitas kawasan industri."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sertifikat TKDN."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perdagangan",
+      "name": "Kementerian Perdagangan (Trade)",
+      "description": "Kementerian Perdagangan (Trade) is the desk residents of Republik Indonesia use for NIB OSS, Izin impor, and Sertifikat asal barang. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "NIB OSS",
+          "description": "NIB OSS is a live service of Kementerian Perdagangan (Trade). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin impor",
+          "description": "Izin impor is a live service of Kementerian Perdagangan (Trade). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat asal barang",
+          "description": "Sertifikat asal barang is a live service of Kementerian Perdagangan (Trade). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NIB OSS file was sent back because the name on the form does not match the civil register used by Kementerian Perdagangan (Trade).",
+        "The receipt for Izin impor is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sertifikat asal barang without travelling twice."
+      ],
+      "documentTips": [
+        "For NIB OSS, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Izin impor, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIB OSS",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Perdagangan (Trade). Ask whether NIB OSS is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NIB OSS with the name and date already held for Izin impor."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sertifikat asal barang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pertanian",
+      "name": "Kementerian Pertanian (Agriculture)",
+      "description": "Kementerian Pertanian (Agriculture) is the desk residents of Republik Indonesia use for Kartu tani, Pupuk bersubsidi, and Sertifikat benih. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Kartu tani",
+          "description": "Kartu tani is a live service of Kementerian Pertanian (Agriculture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pupuk bersubsidi",
+          "description": "Pupuk bersubsidi is a live service of Kementerian Pertanian (Agriculture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat benih",
+          "description": "Sertifikat benih is a live service of Kementerian Pertanian (Agriculture). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kartu tani file was sent back because the name on the form does not match the civil register used by Kementerian Pertanian (Agriculture).",
+        "The receipt for Pupuk bersubsidi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sertifikat benih without travelling twice."
+      ],
+      "documentTips": [
+        "For Kartu tani, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pupuk bersubsidi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kartu tani",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pertanian (Agriculture). Ask whether Kartu tani is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kartu tani with the name and date already held for Pupuk bersubsidi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sertifikat benih."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lingkungan",
+      "name": "Kementerian Lingkungan Hidup (Environment)",
+      "description": "Kementerian Lingkungan Hidup (Environment) is the desk residents of Republik Indonesia use for Persetujuan lingkungan, PROPER, and Pengaduan pencemaran. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Persetujuan lingkungan",
+          "description": "Persetujuan lingkungan is a live service of Kementerian Lingkungan Hidup (Environment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PROPER",
+          "description": "PROPER is a live service of Kementerian Lingkungan Hidup (Environment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pengaduan pencemaran",
+          "description": "Pengaduan pencemaran is a live service of Kementerian Lingkungan Hidup (Environment). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Persetujuan lingkungan file was sent back because the name on the form does not match the civil register used by Kementerian Lingkungan Hidup (Environment).",
+        "The receipt for PROPER is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pengaduan pencemaran without travelling twice."
+      ],
+      "documentTips": [
+        "For Persetujuan lingkungan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PROPER, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Persetujuan lingkungan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Lingkungan Hidup (Environment). Ask whether Persetujuan lingkungan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Persetujuan lingkungan with the name and date already held for PROPER."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pengaduan pencemaran."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kehutanan",
+      "name": "Kementerian Kehutanan (Forestry)",
+      "description": "Kementerian Kehutanan (Forestry) is the desk residents of Republik Indonesia use for Perizinan berusaha kehutanan, Sertifikat legalitas kayu, and Kawasan hutan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Perizinan berusaha kehutanan",
+          "description": "Perizinan berusaha kehutanan is a live service of Kementerian Kehutanan (Forestry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat legalitas kayu",
+          "description": "Sertifikat legalitas kayu is a live service of Kementerian Kehutanan (Forestry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kawasan hutan",
+          "description": "Kawasan hutan is a live service of Kementerian Kehutanan (Forestry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Perizinan berusaha kehutanan file was sent back because the name on the form does not match the civil register used by Kementerian Kehutanan (Forestry).",
+        "The receipt for Sertifikat legalitas kayu is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kawasan hutan without travelling twice."
+      ],
+      "documentTips": [
+        "For Perizinan berusaha kehutanan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sertifikat legalitas kayu, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Perizinan berusaha kehutanan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Kehutanan (Forestry). Ask whether Perizinan berusaha kehutanan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Perizinan berusaha kehutanan with the name and date already held for Sertifikat legalitas kayu."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kawasan hutan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perhubungan",
+      "name": "Kementerian Perhubungan (Transportation)",
+      "description": "Kementerian Perhubungan (Transportation) is the desk residents of Republik Indonesia use for SIM, STNK, and Izin trayek. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "SIM",
+          "description": "SIM is a live service of Kementerian Perhubungan (Transportation). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "STNK",
+          "description": "STNK is a live service of Kementerian Perhubungan (Transportation). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin trayek",
+          "description": "Izin trayek is a live service of Kementerian Perhubungan (Transportation). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SIM file was sent back because the name on the form does not match the civil register used by Kementerian Perhubungan (Transportation).",
+        "The receipt for STNK is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Izin trayek without travelling twice."
+      ],
+      "documentTips": [
+        "For SIM, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For STNK, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Perhubungan (Transportation). Ask whether SIM is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SIM with the name and date already held for STNK."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Izin trayek."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kelautan",
+      "name": "Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries)",
+      "description": "Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries) is the desk residents of Republik Indonesia use for Kartu nelayan, Izin penangkapan ikan, and Sertifikat hak atas tanah nelayan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Kartu nelayan",
+          "description": "Kartu nelayan is a live service of Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin penangkapan ikan",
+          "description": "Izin penangkapan ikan is a live service of Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat hak atas tanah nelayan",
+          "description": "Sertifikat hak atas tanah nelayan is a live service of Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kartu nelayan file was sent back because the name on the form does not match the civil register used by Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries).",
+        "The receipt for Izin penangkapan ikan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sertifikat hak atas tanah nelayan without travelling twice."
+      ],
+      "documentTips": [
+        "For Kartu nelayan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Izin penangkapan ikan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kartu nelayan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Kelautan dan Perikanan (Marine Affairs and Fisheries). Ask whether Kartu nelayan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kartu nelayan with the name and date already held for Izin penangkapan ikan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sertifikat hak atas tanah nelayan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ketenagakerjaan",
+      "name": "Kementerian Ketenagakerjaan (Manpower)",
+      "description": "Kementerian Ketenagakerjaan (Manpower) is the desk residents of Republik Indonesia use for BPJS Ketenagakerjaan, Kartu Prakerja, and Pengaduan PHI. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "BPJS Ketenagakerjaan",
+          "description": "BPJS Ketenagakerjaan is a live service of Kementerian Ketenagakerjaan (Manpower). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kartu Prakerja",
+          "description": "Kartu Prakerja is a live service of Kementerian Ketenagakerjaan (Manpower). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pengaduan PHI",
+          "description": "Pengaduan PHI is a live service of Kementerian Ketenagakerjaan (Manpower). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A BPJS Ketenagakerjaan file was sent back because the name on the form does not match the civil register used by Kementerian Ketenagakerjaan (Manpower).",
+        "The receipt for Kartu Prakerja is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pengaduan PHI without travelling twice."
+      ],
+      "documentTips": [
+        "For BPJS Ketenagakerjaan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kartu Prakerja, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BPJS Ketenagakerjaan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Ketenagakerjaan (Manpower). Ask whether BPJS Ketenagakerjaan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for BPJS Ketenagakerjaan with the name and date already held for Kartu Prakerja."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pengaduan PHI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pu",
+      "name": "Kementerian Pekerjaan Umum (Public Works)",
+      "description": "Kementerian Pekerjaan Umum (Public Works) is the desk residents of Republik Indonesia use for Izin mendirikan bangunan, Pengaduan jalan, and Irigasi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Izin mendirikan bangunan",
+          "description": "Izin mendirikan bangunan is a live service of Kementerian Pekerjaan Umum (Public Works). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pengaduan jalan",
+          "description": "Pengaduan jalan is a live service of Kementerian Pekerjaan Umum (Public Works). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Irigasi",
+          "description": "Irigasi is a live service of Kementerian Pekerjaan Umum (Public Works). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Izin mendirikan bangunan file was sent back because the name on the form does not match the civil register used by Kementerian Pekerjaan Umum (Public Works).",
+        "The receipt for Pengaduan jalan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Irigasi without travelling twice."
+      ],
+      "documentTips": [
+        "For Izin mendirikan bangunan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pengaduan jalan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Izin mendirikan bangunan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pekerjaan Umum (Public Works). Ask whether Izin mendirikan bangunan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Izin mendirikan bangunan with the name and date already held for Pengaduan jalan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Irigasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "perumahan",
+      "name": "Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas)",
+      "description": "Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas) is the desk residents of Republik Indonesia use for FLPP KPR, Rumah susun, and Bantuan stimulan perumahan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "FLPP KPR",
+          "description": "FLPP KPR is a live service of Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rumah susun",
+          "description": "Rumah susun is a live service of Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bantuan stimulan perumahan",
+          "description": "Bantuan stimulan perumahan is a live service of Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A FLPP KPR file was sent back because the name on the form does not match the civil register used by Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas).",
+        "The receipt for Rumah susun is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Bantuan stimulan perumahan without travelling twice."
+      ],
+      "documentTips": [
+        "For FLPP KPR, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Rumah susun, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File FLPP KPR",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Perumahan dan Kawasan Permukiman (Housing and Residential Areas). Ask whether FLPP KPR is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for FLPP KPR with the name and date already held for Rumah susun."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Bantuan stimulan perumahan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kesehatan",
+      "name": "Kementerian Kesehatan (Health)",
+      "description": "Kementerian Kesehatan (Health) is the desk residents of Republik Indonesia use for BPJS Kesehatan, Kartu Indonesia Sehat, and Imunisasi rutin. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "BPJS Kesehatan",
+          "description": "BPJS Kesehatan is a live service of Kementerian Kesehatan (Health). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kartu Indonesia Sehat",
+          "description": "Kartu Indonesia Sehat is a live service of Kementerian Kesehatan (Health). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Imunisasi rutin",
+          "description": "Imunisasi rutin is a live service of Kementerian Kesehatan (Health). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A BPJS Kesehatan file was sent back because the name on the form does not match the civil register used by Kementerian Kesehatan (Health).",
+        "The receipt for Kartu Indonesia Sehat is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Imunisasi rutin without travelling twice."
+      ],
+      "documentTips": [
+        "For BPJS Kesehatan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kartu Indonesia Sehat, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BPJS Kesehatan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Kesehatan (Health). Ask whether BPJS Kesehatan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for BPJS Kesehatan with the name and date already held for Kartu Indonesia Sehat."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Imunisasi rutin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dikdasmen",
+      "name": "Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education)",
+      "description": "Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education) is the desk residents of Republik Indonesia use for Dana BOS, PPDB, and Ijazah nasional. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Dana BOS",
+          "description": "Dana BOS is a live service of Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PPDB",
+          "description": "PPDB is a live service of Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ijazah nasional",
+          "description": "Ijazah nasional is a live service of Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Dana BOS file was sent back because the name on the form does not match the civil register used by Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education).",
+        "The receipt for PPDB is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ijazah nasional without travelling twice."
+      ],
+      "documentTips": [
+        "For Dana BOS, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For PPDB, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dana BOS",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pendidikan Dasar dan Menengah (Primary and Secondary Education). Ask whether Dana BOS is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Dana BOS with the name and date already held for PPDB."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ijazah nasional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "diktisaintek",
+      "name": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology)",
+      "description": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology) is the desk residents of Republik Indonesia use for SNBP, KIP Kuliah, and Ijazah perguruan tinggi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "SNBP",
+          "description": "SNBP is a live service of Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "KIP Kuliah",
+          "description": "KIP Kuliah is a live service of Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ijazah perguruan tinggi",
+          "description": "Ijazah perguruan tinggi is a live service of Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SNBP file was sent back because the name on the form does not match the civil register used by Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology).",
+        "The receipt for KIP Kuliah is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ijazah perguruan tinggi without travelling twice."
+      ],
+      "documentTips": [
+        "For SNBP, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For KIP Kuliah, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SNBP",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Higher Education, Science and Technology). Ask whether SNBP is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SNBP with the name and date already held for KIP Kuliah."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ijazah perguruan tinggi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agraria",
+      "name": "Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning)",
+      "description": "Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning) is the desk residents of Republik Indonesia use for Sertifikat hak atas tanah, Pengecekan sertifikat, and Rencana tata ruang. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Sertifikat hak atas tanah",
+          "description": "Sertifikat hak atas tanah is a live service of Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pengecekan sertifikat",
+          "description": "Pengecekan sertifikat is a live service of Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rencana tata ruang",
+          "description": "Rencana tata ruang is a live service of Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sertifikat hak atas tanah file was sent back because the name on the form does not match the civil register used by Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning).",
+        "The receipt for Pengecekan sertifikat is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Rencana tata ruang without travelling twice."
+      ],
+      "documentTips": [
+        "For Sertifikat hak atas tanah, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pengecekan sertifikat, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sertifikat hak atas tanah",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Agraria dan Tata Ruang / BPN (Agrarian Affairs and Spatial Planning). Ask whether Sertifikat hak atas tanah is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sertifikat hak atas tanah with the name and date already held for Pengecekan sertifikat."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Rencana tata ruang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sosial",
+      "name": "Kementerian Sosial (Social Affairs)",
+      "description": "Kementerian Sosial (Social Affairs) is the desk residents of Republik Indonesia use for PKH, Bantuan sosial pangan, and DTKS. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "PKH",
+          "description": "PKH is a live service of Kementerian Sosial (Social Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bantuan sosial pangan",
+          "description": "Bantuan sosial pangan is a live service of Kementerian Sosial (Social Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "DTKS",
+          "description": "DTKS is a live service of Kementerian Sosial (Social Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A PKH file was sent back because the name on the form does not match the civil register used by Kementerian Sosial (Social Affairs).",
+        "The receipt for Bantuan sosial pangan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts DTKS without travelling twice."
+      ],
+      "documentTips": [
+        "For PKH, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Bantuan sosial pangan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File PKH",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Sosial (Social Affairs). Ask whether PKH is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for PKH with the name and date already held for Bantuan sosial pangan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about DTKS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agama",
+      "name": "Kementerian Agama (Religious Affairs)",
+      "description": "Kementerian Agama (Religious Affairs) is the desk residents of Republik Indonesia use for Akta nikah, Ijazah madrasah, and Rekomendasi haji. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Akta nikah",
+          "description": "Akta nikah is a live service of Kementerian Agama (Religious Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ijazah madrasah",
+          "description": "Ijazah madrasah is a live service of Kementerian Agama (Religious Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rekomendasi haji",
+          "description": "Rekomendasi haji is a live service of Kementerian Agama (Religious Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Akta nikah file was sent back because the name on the form does not match the civil register used by Kementerian Agama (Religious Affairs).",
+        "The receipt for Ijazah madrasah is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Rekomendasi haji without travelling twice."
+      ],
+      "documentTips": [
+        "For Akta nikah, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ijazah madrasah, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Akta nikah",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Agama (Religious Affairs). Ask whether Akta nikah is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Akta nikah with the name and date already held for Ijazah madrasah."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Rekomendasi haji."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "komdigi",
+      "name": "Kementerian Komunikasi dan Digital (Communication and Digital Affairs)",
+      "description": "Kementerian Komunikasi dan Digital (Communication and Digital Affairs) is the desk residents of Republik Indonesia use for Registrasi kartu SIM, Izin penyelenggara telekomunikasi, and Domain .id. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Registrasi kartu SIM",
+          "description": "Registrasi kartu SIM is a live service of Kementerian Komunikasi dan Digital (Communication and Digital Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin penyelenggara telekomunikasi",
+          "description": "Izin penyelenggara telekomunikasi is a live service of Kementerian Komunikasi dan Digital (Communication and Digital Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Domain .id",
+          "description": "Domain .id is a live service of Kementerian Komunikasi dan Digital (Communication and Digital Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registrasi kartu SIM file was sent back because the name on the form does not match the civil register used by Kementerian Komunikasi dan Digital (Communication and Digital Affairs).",
+        "The receipt for Izin penyelenggara telekomunikasi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Domain .id without travelling twice."
+      ],
+      "documentTips": [
+        "For Registrasi kartu SIM, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Izin penyelenggara telekomunikasi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registrasi kartu SIM",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Komunikasi dan Digital (Communication and Digital Affairs). Ask whether Registrasi kartu SIM is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registrasi kartu SIM with the name and date already held for Izin penyelenggara telekomunikasi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Domain .id."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "koperasi",
+      "name": "Kementerian Koperasi (Cooperatives)",
+      "description": "Kementerian Koperasi (Cooperatives) is the desk residents of Republik Indonesia use for Akta pendirian koperasi, NIK koperasi, and RAT koperasi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Akta pendirian koperasi",
+          "description": "Akta pendirian koperasi is a live service of Kementerian Koperasi (Cooperatives). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NIK koperasi",
+          "description": "NIK koperasi is a live service of Kementerian Koperasi (Cooperatives). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "RAT koperasi",
+          "description": "RAT koperasi is a live service of Kementerian Koperasi (Cooperatives). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Akta pendirian koperasi file was sent back because the name on the form does not match the civil register used by Kementerian Koperasi (Cooperatives).",
+        "The receipt for NIK koperasi is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts RAT koperasi without travelling twice."
+      ],
+      "documentTips": [
+        "For Akta pendirian koperasi, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For NIK koperasi, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Akta pendirian koperasi",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Koperasi (Cooperatives). Ask whether Akta pendirian koperasi is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Akta pendirian koperasi with the name and date already held for NIK koperasi."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about RAT koperasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "umkm",
+      "name": "Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs)",
+      "description": "Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs) is the desk residents of Republik Indonesia use for NIB usaha mikro, KUR, and Sertifikat halal usaha kecil. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "NIB usaha mikro",
+          "description": "NIB usaha mikro is a live service of Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "KUR",
+          "description": "KUR is a live service of Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikat halal usaha kecil",
+          "description": "Sertifikat halal usaha kecil is a live service of Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NIB usaha mikro file was sent back because the name on the form does not match the civil register used by Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs).",
+        "The receipt for KUR is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Sertifikat halal usaha kecil without travelling twice."
+      ],
+      "documentTips": [
+        "For NIB usaha mikro, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For KUR, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIB usaha mikro",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Usaha Mikro, Kecil, dan Menengah (MSMEs). Ask whether NIB usaha mikro is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NIB usaha mikro with the name and date already held for KUR."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Sertifikat halal usaha kecil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pppa",
+      "name": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection)",
+      "description": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection) is the desk residents of Republik Indonesia use for Pengaduan kekerasan, Perlindungan anak, and PUSPAGA. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Pengaduan kekerasan",
+          "description": "Pengaduan kekerasan is a live service of Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Perlindungan anak",
+          "description": "Perlindungan anak is a live service of Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "PUSPAGA",
+          "description": "PUSPAGA is a live service of Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pengaduan kekerasan file was sent back because the name on the form does not match the civil register used by Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection).",
+        "The receipt for Perlindungan anak is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts PUSPAGA without travelling twice."
+      ],
+      "documentTips": [
+        "For Pengaduan kekerasan, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Perlindungan anak, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pengaduan kekerasan",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Women's Empowerment and Child Protection). Ask whether Pengaduan kekerasan is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pengaduan kekerasan with the name and date already held for Perlindungan anak."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about PUSPAGA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "panrb",
+      "name": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform)",
+      "description": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform) is the desk residents of Republik Indonesia use for Seleksi CASN, Layanan kepegawaian, and Reformasi birokrasi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Seleksi CASN",
+          "description": "Seleksi CASN is a live service of Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Layanan kepegawaian",
+          "description": "Layanan kepegawaian is a live service of Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reformasi birokrasi",
+          "description": "Reformasi birokrasi is a live service of Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Seleksi CASN file was sent back because the name on the form does not match the civil register used by Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform).",
+        "The receipt for Layanan kepegawaian is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Reformasi birokrasi without travelling twice."
+      ],
+      "documentTips": [
+        "For Seleksi CASN, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Layanan kepegawaian, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Seleksi CASN",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (Administrative Reform). Ask whether Seleksi CASN is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Seleksi CASN with the name and date already held for Layanan kepegawaian."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Reformasi birokrasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "desa",
+      "name": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions)",
+      "description": "Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions) is the desk residents of Republik Indonesia use for Dana desa, BUMDes, and Indeks desa membangun. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Dana desa",
+          "description": "Dana desa is a live service of Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "BUMDes",
+          "description": "BUMDes is a live service of Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Indeks desa membangun",
+          "description": "Indeks desa membangun is a live service of Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Dana desa file was sent back because the name on the form does not match the civil register used by Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions).",
+        "The receipt for BUMDes is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Indeks desa membangun without travelling twice."
+      ],
+      "documentTips": [
+        "For Dana desa, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For BUMDes, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dana desa",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Desa dan Pembangunan Daerah Tertinggal (Villages and Disadvantaged Regions). Ask whether Dana desa is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Dana desa with the name and date already held for BUMDes."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Indeks desa membangun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transmigrasi",
+      "name": "Kementerian Transmigrasi (Transmigration)",
+      "description": "Kementerian Transmigrasi (Transmigration) is the desk residents of Republik Indonesia use for Penempatan transmigran, Lahan plasma, and Fasilitas permukiman transmigrasi. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Penempatan transmigran",
+          "description": "Penempatan transmigran is a live service of Kementerian Transmigrasi (Transmigration). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lahan plasma",
+          "description": "Lahan plasma is a live service of Kementerian Transmigrasi (Transmigration). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fasilitas permukiman transmigrasi",
+          "description": "Fasilitas permukiman transmigrasi is a live service of Kementerian Transmigrasi (Transmigration). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Penempatan transmigran file was sent back because the name on the form does not match the civil register used by Kementerian Transmigrasi (Transmigration).",
+        "The receipt for Lahan plasma is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Fasilitas permukiman transmigrasi without travelling twice."
+      ],
+      "documentTips": [
+        "For Penempatan transmigran, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lahan plasma, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Penempatan transmigran",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Transmigrasi (Transmigration). Ask whether Penempatan transmigran is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Penempatan transmigran with the name and date already held for Lahan plasma."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Fasilitas permukiman transmigrasi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bappenas",
+      "name": "Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning)",
+      "description": "Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning) is the desk residents of Republik Indonesia use for RPJMN, Usulan proyek, and Pemantauan pembangunan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "RPJMN",
+          "description": "RPJMN is a live service of Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Usulan proyek",
+          "description": "Usulan proyek is a live service of Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pemantauan pembangunan",
+          "description": "Pemantauan pembangunan is a live service of Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A RPJMN file was sent back because the name on the form does not match the civil register used by Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning).",
+        "The receipt for Usulan proyek is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pemantauan pembangunan without travelling twice."
+      ],
+      "documentTips": [
+        "For RPJMN, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Usulan proyek, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File RPJMN",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Perencanaan Pembangunan Nasional / Bappenas (National Development Planning). Ask whether RPJMN is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for RPJMN with the name and date already held for Usulan proyek."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pemantauan pembangunan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kebudayaan",
+      "name": "Kementerian Kebudayaan (Cultural Affairs)",
+      "description": "Kementerian Kebudayaan (Cultural Affairs) is the desk residents of Republik Indonesia use for Cagar budaya, Dana kebudayaan, and Warisan budaya takbenda. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Cagar budaya",
+          "description": "Cagar budaya is a live service of Kementerian Kebudayaan (Cultural Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dana kebudayaan",
+          "description": "Dana kebudayaan is a live service of Kementerian Kebudayaan (Cultural Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Warisan budaya takbenda",
+          "description": "Warisan budaya takbenda is a live service of Kementerian Kebudayaan (Cultural Affairs). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Cagar budaya file was sent back because the name on the form does not match the civil register used by Kementerian Kebudayaan (Cultural Affairs).",
+        "The receipt for Dana kebudayaan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Warisan budaya takbenda without travelling twice."
+      ],
+      "documentTips": [
+        "For Cagar budaya, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Dana kebudayaan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cagar budaya",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Kebudayaan (Cultural Affairs). Ask whether Cagar budaya is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Cagar budaya with the name and date already held for Dana kebudayaan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Warisan budaya takbenda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pariwisata",
+      "name": "Kementerian Pariwisata (Tourism)",
+      "description": "Kementerian Pariwisata (Tourism) is the desk residents of Republik Indonesia use for TDUP, Sertifikasi CHSE, and Klasifikasi hotel. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "TDUP",
+          "description": "TDUP is a live service of Kementerian Pariwisata (Tourism). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Sertifikasi CHSE",
+          "description": "Sertifikasi CHSE is a live service of Kementerian Pariwisata (Tourism). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Klasifikasi hotel",
+          "description": "Klasifikasi hotel is a live service of Kementerian Pariwisata (Tourism). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A TDUP file was sent back because the name on the form does not match the civil register used by Kementerian Pariwisata (Tourism).",
+        "The receipt for Sertifikasi CHSE is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Klasifikasi hotel without travelling twice."
+      ],
+      "documentTips": [
+        "For TDUP, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Sertifikasi CHSE, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File TDUP",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pariwisata (Tourism). Ask whether TDUP is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for TDUP with the name and date already held for Sertifikasi CHSE."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Klasifikasi hotel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ekraf",
+      "name": "Kementerian Ekonomi Kreatif (Creative Economy)",
+      "description": "Kementerian Ekonomi Kreatif (Creative Economy) is the desk residents of Republik Indonesia use for Hak cipta, Fasilitasi ekraf, and Pendaftaran pelaku kreatif. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Hak cipta",
+          "description": "Hak cipta is a live service of Kementerian Ekonomi Kreatif (Creative Economy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fasilitasi ekraf",
+          "description": "Fasilitasi ekraf is a live service of Kementerian Ekonomi Kreatif (Creative Economy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pendaftaran pelaku kreatif",
+          "description": "Pendaftaran pelaku kreatif is a live service of Kementerian Ekonomi Kreatif (Creative Economy). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Hak cipta file was sent back because the name on the form does not match the civil register used by Kementerian Ekonomi Kreatif (Creative Economy).",
+        "The receipt for Fasilitasi ekraf is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pendaftaran pelaku kreatif without travelling twice."
+      ],
+      "documentTips": [
+        "For Hak cipta, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fasilitasi ekraf, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hak cipta",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Ekonomi Kreatif (Creative Economy). Ask whether Hak cipta is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Hak cipta with the name and date already held for Fasilitasi ekraf."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pendaftaran pelaku kreatif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pora",
+      "name": "Kementerian Pemuda dan Olahraga (Youth and Sports)",
+      "description": "Kementerian Pemuda dan Olahraga (Youth and Sports) is the desk residents of Republik Indonesia use for Kartu pemuda, Pembinaan atlet, and Izin kegiatan kepemudaan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Kartu pemuda",
+          "description": "Kartu pemuda is a live service of Kementerian Pemuda dan Olahraga (Youth and Sports). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pembinaan atlet",
+          "description": "Pembinaan atlet is a live service of Kementerian Pemuda dan Olahraga (Youth and Sports). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin kegiatan kepemudaan",
+          "description": "Izin kegiatan kepemudaan is a live service of Kementerian Pemuda dan Olahraga (Youth and Sports). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kartu pemuda file was sent back because the name on the form does not match the civil register used by Kementerian Pemuda dan Olahraga (Youth and Sports).",
+        "The receipt for Pembinaan atlet is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Izin kegiatan kepemudaan without travelling twice."
+      ],
+      "documentTips": [
+        "For Kartu pemuda, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Pembinaan atlet, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kartu pemuda",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pemuda dan Olahraga (Youth and Sports). Ask whether Kartu pemuda is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kartu pemuda with the name and date already held for Pembinaan atlet."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Izin kegiatan kepemudaan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "investasi",
+      "name": "Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry)",
+      "description": "Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry) is the desk residents of Republik Indonesia use for OSS investasi, Izin prinsip, and Fasilitas tax holiday. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "OSS investasi",
+          "description": "OSS investasi is a live service of Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Izin prinsip",
+          "description": "Izin prinsip is a live service of Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fasilitas tax holiday",
+          "description": "Fasilitas tax holiday is a live service of Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A OSS investasi file was sent back because the name on the form does not match the civil register used by Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry).",
+        "The receipt for Izin prinsip is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Fasilitas tax holiday without travelling twice."
+      ],
+      "documentTips": [
+        "For OSS investasi, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Izin prinsip, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File OSS investasi",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Investasi dan Hilirisasi / BKPM (Investment and Downstream Industry). Ask whether OSS investasi is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for OSS investasi with the name and date already held for Izin prinsip."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Fasilitas tax holiday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pmi",
+      "name": "Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection)",
+      "description": "Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection) is the desk residents of Republik Indonesia use for SIP2MI, Kepesertaan BPJS pekerja migran, and Pengaduan penempatan. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "SIP2MI",
+          "description": "SIP2MI is a live service of Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kepesertaan BPJS pekerja migran",
+          "description": "Kepesertaan BPJS pekerja migran is a live service of Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pengaduan penempatan",
+          "description": "Pengaduan penempatan is a live service of Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SIP2MI file was sent back because the name on the form does not match the civil register used by Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection).",
+        "The receipt for Kepesertaan BPJS pekerja migran is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pengaduan penempatan without travelling twice."
+      ],
+      "documentTips": [
+        "For SIP2MI, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kepesertaan BPJS pekerja migran, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIP2MI",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Pelindungan Pekerja Migran Indonesia (Migrant Worker Protection). Ask whether SIP2MI is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SIP2MI with the name and date already held for Kepesertaan BPJS pekerja migran."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pengaduan penempatan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kependudukan",
+      "name": "Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development)",
+      "description": "Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development) is the desk residents of Republik Indonesia use for Pendataan keluarga, Layanan KB, and Kartu keluarga sejahtera. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Pendataan keluarga",
+          "description": "Pendataan keluarga is a live service of Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Layanan KB",
+          "description": "Layanan KB is a live service of Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kartu keluarga sejahtera",
+          "description": "Kartu keluarga sejahtera is a live service of Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pendataan keluarga file was sent back because the name on the form does not match the civil register used by Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development).",
+        "The receipt for Layanan KB is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kartu keluarga sejahtera without travelling twice."
+      ],
+      "documentTips": [
+        "For Pendataan keluarga, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Layanan KB, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pendataan keluarga",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Kependudukan dan Pembangunan Keluarga (Population and Family Development). Ask whether Pendataan keluarga is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pendataan keluarga with the name and date already held for Layanan KB."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kartu keluarga sejahtera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "haji",
+      "name": "Kementerian Haji dan Umrah (Hajj and Umrah)",
+      "description": "Kementerian Haji dan Umrah (Hajj and Umrah) is the desk residents of Republik Indonesia use for Porsi haji, Visa umrah, and BPIH. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Porsi haji",
+          "description": "Porsi haji is a live service of Kementerian Haji dan Umrah (Hajj and Umrah). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Visa umrah",
+          "description": "Visa umrah is a live service of Kementerian Haji dan Umrah (Hajj and Umrah). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "BPIH",
+          "description": "BPIH is a live service of Kementerian Haji dan Umrah (Hajj and Umrah). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Porsi haji file was sent back because the name on the form does not match the civil register used by Kementerian Haji dan Umrah (Hajj and Umrah).",
+        "The receipt for Visa umrah is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts BPIH without travelling twice."
+      ],
+      "documentTips": [
+        "For Porsi haji, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Visa umrah, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Porsi haji",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kementerian Haji dan Umrah (Hajj and Umrah). Ask whether Porsi haji is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Porsi haji with the name and date already held for Visa umrah."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about BPIH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bp-bumn",
+      "name": "Badan Pengelola BUMN (State-Owned Enterprise Management Agency)",
+      "description": "Badan Pengelola BUMN (State-Owned Enterprise Management Agency) is the desk residents of Republik Indonesia use for Laporan BUMN, Penunjukan pengurus, and Dividen negara. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Laporan BUMN",
+          "description": "Laporan BUMN is a live service of Badan Pengelola BUMN (State-Owned Enterprise Management Agency). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Penunjukan pengurus",
+          "description": "Penunjukan pengurus is a live service of Badan Pengelola BUMN (State-Owned Enterprise Management Agency). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dividen negara",
+          "description": "Dividen negara is a live service of Badan Pengelola BUMN (State-Owned Enterprise Management Agency). The counter in Republik Indonesia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Laporan BUMN file was sent back because the name on the form does not match the civil register used by Badan Pengelola BUMN (State-Owned Enterprise Management Agency).",
+        "The receipt for Penunjukan pengurus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Dividen negara without travelling twice."
+      ],
+      "documentTips": [
+        "For Laporan BUMN, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Penunjukan pengurus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Laporan BUMN",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Badan Pengelola BUMN (State-Owned Enterprise Management Agency). Ask whether Laporan BUMN is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Laporan BUMN with the name and date already held for Penunjukan pengurus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Dividen negara."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
